@@ -1,0 +1,8 @@
+name: astrbot_plugin_memory # 插件唯一识别名
+display_name: 记忆
+desc: 让她记住主人/群友说过的事，私聊与群聊共享同一份记忆
+help: 指令：/记住 内容（存一条）；/忘记 关键词（删）；/记忆（查看）
+version: v1.0.0
+author: fish-framework
+repo: ""
+astrbot_version: ">=4.11.0"
