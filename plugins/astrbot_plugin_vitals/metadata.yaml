@@ -1,0 +1,8 @@
+﻿name: astrbot_plugin_vitals
+desc: 生命状态：由生理状态驱动的情绪系统（递质/HPA轴/奖赏/依恋/记仇 → 提示词 + 回复条数）
+version: 1.0.0
+author: fish-framework
+repo: ""
+display_name: 生命状态
+short_desc: 她的情绪不是演出来的，是算出来的
+astrbot_version: ">=4.0.0"
