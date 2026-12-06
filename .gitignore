@@ -1,0 +1,24 @@
+# 她的记忆与状态，永远不要上传
+data/
+记忆/
+她自己的/
+自我/
+*.jsonl
+*.bak
+*.bak_*
+
+# 密钥
+.env
+keys.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
