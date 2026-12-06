@@ -1,0 +1,8 @@
+﻿name: astrbot_plugin_self
+desc: 自我层：晚间三行日记 + 问题箱（不进记忆库，不写人格）
+version: 1.0.0
+author: fish-framework
+repo: ""
+display_name: 自我层
+short_desc: 她每天写三行、攒一个问题
+astrbot_version: ">=4.0.0"
