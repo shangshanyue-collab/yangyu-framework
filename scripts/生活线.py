@@ -31,7 +31,7 @@ except Exception:
 MEM = MEM_DIR
 LINE_F = os.path.join(MEM, "生活线.jsonl")
 MOOD_F = os.path.join(MEM, "心情.json")
-KEY = "REDACTED_DEEPSEEK_KEY"
+KEY = os.environ.get("DEEPSEEK_KEY", "REDACTED_DEEPSEEK_KEY")
 MODEL = "deepseek-flash"
 
 

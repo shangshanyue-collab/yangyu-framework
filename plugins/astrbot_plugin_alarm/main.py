@@ -27,7 +27,7 @@ MEM = MEM_DIR
 STORE = os.path.join(MEM, "提醒.jsonl")
 SHARED = os.path.join(MEM, "共享_私聊.txt")
 ONEBOT = "http://127.0.0.1:3000"
-TOKEN = "REDACTED_QQ_TOKEN"
+TOKEN = os.environ.get("QQ_TOKEN", "REDACTED_QQ_TOKEN")
 MASTER = YOUR_QQ
 
 # 中文数字 → 阿拉伯

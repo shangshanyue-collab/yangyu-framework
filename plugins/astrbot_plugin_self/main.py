@@ -44,7 +44,7 @@ PERSONA = _os.environ.get("JN_PERSONA", _os.path.join(_os.path.dirname(_os.path.
 VITALS = os.path.join(BASE, "生命状态.json")
 IMP = os.path.join(BASE, "重要.txt")
 
-KEY = "REDACTED_DEEPSEEK_KEY"
+KEY = os.environ.get("DEEPSEEK_KEY", "REDACTED_DEEPSEEK_KEY")
 MODEL = "deepseek-flash"
 AT = (23, 20)          # 每天 23:20
 Q_GAP_DAYS = 7

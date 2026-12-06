@@ -6,10 +6,11 @@
 · 锁屏时返回空（不偷看锁屏）
 """
 import base64
+import os
 import json
 import urllib.request
 
-KEY = "REDACTED_DEEPSEEK_KEY"
+KEY = os.environ.get("DEEPSEEK_KEY", "REDACTED_DEEPSEEK_KEY")
 MODEL = "deepseek-flash"
 
 PROMPT = (

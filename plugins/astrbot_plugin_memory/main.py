@@ -22,7 +22,7 @@ IMPORTANT_FILE = os.path.join(BASE_DIR, "重要.txt")   # 重要记忆（永久�
 CASUAL_FILE = os.path.join(BASE_DIR, "记忆.txt")      # 零散记忆（可清理）
 WEIGHT_FILE = os.path.join(BASE_DIR, "记忆权重.json")  # 每条记忆的权重与最近提起时间
 ARCHIVE_FILE = os.path.join(BASE_DIR, "归档.txt")      # 淡忘的记忆（不删，可翻）
-DEEPSEEK_KEY = "REDACTED_DEEPSEEK_KEY"
+DEEPSEEK_KEY = os.environ.get("DEEPSEEK_KEY", "REDACTED_DEEPSEEK_KEY")
 
 INJECT_LIMIT = 45      # 每轮最多注入多少条（按权重取前 N）
 DECAY_PER_DAY = 0.1    # 每天自然衰减

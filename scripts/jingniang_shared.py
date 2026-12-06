@@ -504,7 +504,7 @@ EXTRACT_PROMPT = (
     "只输出上面几种格式之一。\n\n"
 )
 
-KEY = "REDACTED_DEEPSEEK_KEY"
+KEY = os.environ.get("DEEPSEEK_KEY", "REDACTED_DEEPSEEK_KEY")
 MODEL = "deepseek-flash"
 
 

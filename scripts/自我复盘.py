@@ -36,7 +36,7 @@ PERSONA = os.path.join(BASE, "persona_jingniang.md")
 SELF_DIR = os.path.join(MEM, "自我")
 DAILY = os.path.join(SELF_DIR, "复盘.jsonl")
 CHANGELOG = os.path.join(SELF_DIR, "改动记录.jsonl")
-KEY = "REDACTED_DEEPSEEK_KEY"
+KEY = os.environ.get("DEEPSEEK_KEY", "REDACTED_DEEPSEEK_KEY")
 MODEL = "deepseek-flash"
 APPENDIX = "## 她最近的样子（自动记录 · 可删）"
 

@@ -35,7 +35,7 @@ SHARED = os.path.join(MEM, "共享_私聊.txt")
 MOOD_H = os.path.join(MEM, "心情历史.jsonl")
 IMP = os.path.join(MEM, "重要.txt")
 CAS = os.path.join(MEM, "记忆.txt")
-KEY = "REDACTED_DEEPSEEK_KEY"
+KEY = os.environ.get("DEEPSEEK_KEY", "REDACTED_DEEPSEEK_KEY")
 MODEL = "deepseek-flash"
 
 PROMPT = (
