@@ -121,8 +121,15 @@ JN_PERSONA=/path/to/persona.md     # 人格卡
 JN_BACKUP=/path/to/backup          # 备份根目录（默认 <JN_BASE>/备份）
 ```
 
-**然后填 key**：插件和脚本里有 `REDACTED_DEEPSEEK_KEY` / `REDACTED_QQ_TOKEN` 占位，换成你自己的。
-（这一步以后会收进一份 `config.example.yaml`，现在还是分散的 10 处。）
+**然后填 key**：只剩三个密钥要填，全部走环境变量，不用改任何代码
+
+```bash
+DEEPSEEK_KEY=sk-...        # LLM，任何 OpenAI 兼容接口都行
+QQ_TOKEN=...               # QQ 侧凭据，按你的适配器填
+ONEBOT_TOKEN=...           # OneBot 反向 WS 的 token
+```
+
+模板见 [`.env.example`](.env.example)，每个变量的含义、默认值、以及"只填一个 key 能跑成什么样"都写在 [docs/配置说明.md](docs/配置说明.md) 里。
 
 ---
 
@@ -144,9 +151,11 @@ JN_BACKUP=/path/to/backup          # 备份根目录（默认 <JN_BASE>/备份�
 
 ## 演示
 
-> 截图/GIF 待补：把 QQ 对话截图放进 `docs/demo/`，再把下面这行取消注释。
+> 截图/GIF 待补：把 QQ 对话截图存成 `docs/demo/conversation.png`，把下面这行的注释去掉即可。
 >
-> `![对话示例](docs/demo/conversation.png)`
+> ```markdown
+> ![对话示例](docs/demo/conversation.png)
+> ```
 
 ---
 
