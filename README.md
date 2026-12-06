@@ -39,6 +39,10 @@ flowchart TB
     CRON --> VIT
 ```
 
+上面是主干。更细的一版（L0 记忆库 / L1 生命引擎 / L2 三层判定 / L3 外化，以及"暂时不想回"这条延迟分支）见这张图：
+
+![动机架构](docs/demo/architecture.jpg)
+
 三条设计决定，是这套东西跟"角色扮演 prompt"的分界：
 
 **① 记忆会忘，但被重提的会回来。**
@@ -151,11 +155,14 @@ ONEBOT_TOKEN=...           # OneBot 反向 WS 的 token
 
 ## 演示
 
-> 截图/GIF 待补：把 QQ 对话截图存成 `docs/demo/conversation.png`，把下面这行的注释去掉即可。
->
-> ```markdown
-> ![对话示例](docs/demo/conversation.png)
-> ```
+真机截图（QQ，语音 + 文字）。左边是她自己挑的由头——"你今天跟别人聊那么久"；右边是她说完一句重话之后，自己承认后悔。
+
+| 由头自己找 | 说完自己知道 |
+|---|---|
+| <img src="docs/demo/conversation-1.jpg" width="330"> | <img src="docs/demo/conversation-2.jpg" width="330"> |
+
+两段都不是写死的台词。语音是她自己的声线（见手册第 9 节），文字是模型按当前状态生成的——
+想知道某句话当初为什么这么说，去看 `生命状态.json` 和 `记忆权重.json`，而不是找剧本。
 
 ---
 
